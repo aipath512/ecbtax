@@ -26,6 +26,9 @@
 
 - [Pagina principală](https://ecbtax.com/): prezentarea firmei, catalogul complet de servicii cu coduri de practică, procesul de colaborare în patru pași, stratul de încredere și întrebări frecvente.
 - [Servicii](https://ecbtax.com/servicii/): cele șapte linii comerciale aprobate și 50 de răspunsuri despre livrabile, eligibilitate și colaborare.
+- [Contabilitate](https://ecbtax.com/contabilitate/): contabilitate SRL și PFA în București, pachete de la 300 lei/lună fără TVA, preluare de la alt contabil.
+- [Conformitate fiscală](https://ecbtax.com/conformitate-fiscala/): declarații fiscale, TVA, RO e-Factura și SAF-T D406.
+- [Consultanță fiscală](https://ecbtax.com/consultanta-fiscala/): opțiuni fiscale, TVA, dividende.
 - [Trust Center](https://ecbtax.com/trust-center): credențialele profesionale publicate ca dovezi verificabile — patru documente PDF cu hash SHA-256 și atestare OpenTimestamps în blocul Bitcoin 954297.
 - [Întrebări frecvente](https://ecbtax.com/intrebari): zece răspunsuri despre servicii, preluarea contabilității de la altă firmă, suport ANAF, salarizare și REGES-ONLINE, documente necesare și modul de stabilire a prețului.
 - [Contact](https://ecbtax.com/contact): datele de contact și cei trei pași prin care începe o colaborare.

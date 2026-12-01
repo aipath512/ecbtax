@@ -34,6 +34,9 @@ STATIC = [
     ("/a2a-proof", "a2a-proof.html", "monthly", "0.9"),
     ("/servicii/", "servicii/index.html", "monthly", "0.9"),
     ("/blog/", "blog/index.html", "weekly", "0.8"),
+    ("/contabilitate/", "contabilitate/index.html", "monthly", "0.9"),
+    ("/conformitate-fiscala/", "conformitate-fiscala/index.html", "monthly", "0.8"),
+    ("/consultanta-fiscala/", "consultanta-fiscala/index.html", "monthly", "0.8"),
 ]
 
 # Pagini servite de Worker (aiventure-legal-worker), nu din fisiere din repo.
