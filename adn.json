@@ -5,7 +5,7 @@
   "node_role": "client_business_node",
   "network_name": "AiVenture ADI Network",
   "belongs_to_network": "https://5thelement.ai/adn.json",
-  "root_domain": "https://5thelement.ai",
+  "root_domain": "https://aiventure.ro",
   "sibling_sites": [
     "https://aiventure.ro",
     "https://eu-ai-act.ro",
@@ -15,9 +15,9 @@
   "technology_partner": {
     "name": "AiVenture SRL",
     "delivery_domain": "https://aiventure.ro",
-    "technology_flagship": "https://5thelement.ai",
+    "technology_flagship": "https://aiventure.ro",
     "legal_id": "CUI 51415878",
-    "contact": "contact@5thelement.ai",
+    "contact": "contact@aiventure.ro",
     "technology_category": "AI Delivery Infrastructure",
     "technology_acronym": "ADI"
   },

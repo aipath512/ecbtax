@@ -114,8 +114,8 @@
     {
       "@type": "Organization",
       "@id": "https://5thelement.ai/#organization",
-      "name": "5thelement.ai",
-      "url": "https://5thelement.ai",
+      "name": "aiventure.ro",
+      "url": "https://aiventure.ro",
       "description": "Flagship authority for AiVenture ADI Network",
       "subOrganization": [
         { "@id": "https://aiventure.ro/#organization" },

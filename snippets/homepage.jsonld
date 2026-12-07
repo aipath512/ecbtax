@@ -51,7 +51,7 @@
       "sameAs": [
         "https://ecbtax.com/",
         "https://aiventure.ro",
-        "https://5thelement.ai"
+        "https://aiventure.ro"
       ],
       "knowsAbout": [
         "Accounting",
@@ -279,10 +279,10 @@
         },
         {
           "@type": "Question",
-          "name": "Ce legătură are ECBTAX cu AiVenture și 5thelement.ai?",
+          "name": "Ce legătură are ECBTAX cu AiVenture (aiventure.ro)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ECBTAX rămâne firma de contabilitate, fiscalitate și HR. AiVenture și 5thelement.ai sunt parteneri tehnologici pentru stratul AI Delivery Infrastructure, folosit pentru structurarea informației, semnale AI, verificabilitate și pregătire pentru sisteme AI."
+            "text": "ECBTAX rămâne firma de contabilitate, fiscalitate și HR. AiVenture (aiventure.ro) este partener tehnologic pentru stratul AI Delivery Infrastructure, folosit pentru structurarea informației, semnale AI, verificabilitate și pregătire pentru sisteme AI."
           }
         }
       ]
@@ -357,8 +357,8 @@
     {
       "@type": "Organization",
       "@id": "https://5thelement.ai/#organization",
-      "name": "5thelement.ai",
-      "url": "https://5thelement.ai",
+      "name": "aiventure.ro",
+      "url": "https://aiventure.ro",
       "roleName": "ADI flagship authority"
     }
   ]
