@@ -29,6 +29,7 @@ STATIC = [
     ("/trust-center", "trust-center.html", "monthly", "0.9"),
     ("/startup-pack.html", "startup-pack.html", "monthly", "0.9"),
     ("/rapoarte.html", "rapoarte.html", "weekly", "0.9"),
+    ("/dovezi/", "dovezi/index.html", "monthly", "0.8"),
     ("/intrebari", "intrebari.html", "monthly", "0.8"),
     ("/contact", "contact.html", "yearly", "0.7"),
     ("/a2a-proof", "a2a-proof.html", "monthly", "0.9"),
